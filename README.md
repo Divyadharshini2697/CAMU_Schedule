@@ -72,7 +72,7 @@ footer {
 <body>
 <header>SLOT TIME TABLE</header>
 <img src="logo.png" height="100" width="540">
-<h3>ANISH K B(25019112)</h3>
+<h3>Divya Dharshini . S (2601832)</h3>
 <table class="table table-bordered">
 <caption><b>Time Table</b></caption>
 <tr class="bg-danger">
